@@ -348,17 +348,4 @@ a { color: inherit; text-decoration: none; }
     backdrop-filter: blur(12px);
     transition: opacity .25s var(--ease), transform .25s var(--ease);
   }
-  .side-nav.is-mobile-open { opacity: 1; pointer-events: auto; transform: translateY(0); }
-  .nav-track { display: none; }
-  .nav-dot { width: 34px; height: 28px; }
-  .nav-dot span { position: static; opacity: 1; transform: none; font-size: 9px; }
-  .nav-dot::before { display: none; }
-  .nav-dot.is-active { color: var(--orange-bright); }
-  .site-footer { grid-template-columns: 1fr; }
-  .boot-core { padding: 28px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
-}
+  .side-nav.is
